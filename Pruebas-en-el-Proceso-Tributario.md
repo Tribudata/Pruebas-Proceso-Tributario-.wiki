@@ -4,4 +4,10 @@ Instrumento o medio con el cual se pretende demostrar la verdad o falsedad de un
 ## Etapas
 
 ### Solicitar la prueba
+### Decretar la prueba
+### Practicar la prueba 
+### Valorar la prueba
+### Objeto de la prueba
+
+## El tema de la prueba
 
